@@ -1,0 +1,96 @@
+WPF : Windows Presentation foundation.
+	It is a lib, It is used to develop 
+	software application.
+	It supports touch tech,
+	Rich User Interface we can achieve.
+	
+		Web Services
+
+IRCTC-official web application
+
+Railway Ticket : PhonePe, Gpay, Paytm
+		 1-Tier - s1
+
+	PhonePe 1-Tier - S1 <=> Webservices<=> IRCTC-- Booked
+	http					http
+	tcp					tcp
+	soap					SOAP
+WebServices : It is an application which provides communication between two different application if they know
+same protocol.
+
+
+WCF : Windows Communication Foundation
+
+		x - Application	<===WCF===> Y-Application
+			A-Pro			 Z-Pro
+
+WCF services provides communication between two different applications which can understand different protocols.
+
+	
+
+Silverlight : It is a tool which is used to design 2D and 3D animated Images which are
+used in application development.
+
+CLR (Common language Runtime) : CLR provides Run time Environment for the all the languages which are supported by the .Net , Hence It is called as Common Language Runtime(Compilation and Execution).
+
+CLR consists of JIT compiler,
+GC Garbage collector.
+
+			Computer Programming languages
+				1. Low Level languages(Machine Language)
+		The programming languages which can be understood by the computer are 			called low level languages. Computer can only understand binary code.
+		Example : ALP(Assembly Language Programming)
+		
+						
+				2. High Level languages
+
+		The Computer Programming languages which can't be understood by the
+		computer, and they can be written in English, Hence these languages
+		can be called high level programming languages.
+
+		In order to convert high level languages into low level languages we
+		use Translators
+
+		Compilers C# uses compiler(JIT) just in time compiler
+		
+		Interpreter
+
+		Example : C,C++ ,C# Java
+				Translators :
+
+		Translators can convert high level to low level languages.
+
+		Compiler : It can execute the code from left to right and then it will
+		move to the next line an if any errors are , it will note , and it will 		move to the next line at the end it will give summary of errors and 			warnings.
+		After rectifying the errors and warnings, program will be executed 			successfully.
+
+		----------- note error 1 line
+		----------  note 
+		------------
+		--------------
+
+			Error : 1
+			Warning : 0
+
+		Interpreter:
+			-----------------  Error in 1st line, Interpreter shows error
+			and if we rectify then only it will go for next line.
+			-----------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
